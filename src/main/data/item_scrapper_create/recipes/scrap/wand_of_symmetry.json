@@ -1,0 +1,44 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "type": "forge:nbt",
+      "item": "minecraft:glass",
+      "nbt": "{isc_dummy:1b}"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "minecraft:glass",
+      "nbt": "{isc_dummy:1b}"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "minecraft:glass",
+      "nbt": "{isc_dummy:1b}"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "minecraft:ender_pearl",
+      "nbt": "{isc_dummy:1b}"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "create:precision_mechanism",
+      "nbt": "{isc_dummy:1b}"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "create:brass_ingot",
+      "nbt": "{isc_dummy:1b}"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "minecraft:obsidian",
+      "nbt": "{isc_dummy:1b}"
+    }
+  ],
+  "result": {
+    "item": "create:wand_of_symmetry",
+    "count": 1
+  }
+}

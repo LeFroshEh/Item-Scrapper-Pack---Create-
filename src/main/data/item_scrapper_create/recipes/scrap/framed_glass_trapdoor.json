@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "type": "forge:nbt",
+      "item": "minecraft:oak_trapdoor",
+      "nbt": "{isc_dummy:1b}"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "create:framed_glass",
+      "nbt": "{isc_dummy:1b}"
+    }
+  ],
+  "result": {
+    "item": "create:framed_glass_trapdoor",
+    "count": 1
+  }
+}

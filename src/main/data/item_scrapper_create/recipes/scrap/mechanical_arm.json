@@ -1,0 +1,39 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "type": "forge:nbt",
+      "item": "create:brass_sheet",
+      "nbt": "{isc_dummy:1b}"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "create:brass_sheet",
+      "nbt": "{isc_dummy:1b}"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "create:brass_sheet",
+      "nbt": "{isc_dummy:1b}"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "create:andesite_alloy",
+      "nbt": "{isc_dummy:1b}"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "create:precision_mechanism",
+      "nbt": "{isc_dummy:1b}"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "create:brass_casing",
+      "nbt": "{isc_dummy:1b}"
+    }
+  ],
+  "result": {
+    "item": "create:mechanical_arm",
+    "count": 1
+  }
+}

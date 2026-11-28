@@ -1,0 +1,36 @@
+{
+  "create:copper_backtank": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 4,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 20.0,
+          "max": 35.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/copper_backtank"
+      }
+    }
+  ],
+  "create:netherite_backtank": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 5,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 40.0,
+          "max": 60.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/netherite_backtank"
+      }
+    }
+  ]
+}

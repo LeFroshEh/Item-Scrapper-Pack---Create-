@@ -1,0 +1,699 @@
+{
+  "create:mechanical_press": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 4,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 40.0,
+          "max": 60.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/mechanical_press"
+      }
+    }
+  ],
+  "create:mechanical_mixer": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 4,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 40.0,
+          "max": 60.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "create:crafting/kinetics/mechanical_mixer"
+      }
+    }
+  ],
+  "create:mechanical_drill": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 4,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 25.0,
+          "max": 35.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/mechanical_drill"
+      }
+    }
+  ],
+  "create:mechanical_saw": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 4,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 25.0,
+          "max": 35.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/mechanical_saw"
+      }
+    }
+  ],
+  "create:mechanical_harvester": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 4,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 25.0,
+          "max": 35.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/mechanical_harvester"
+      }
+    }
+  ],
+  "create:mechanical_plough": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 4,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 25.0,
+          "max": 35.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/mechanical_plough"
+      }
+    }
+  ],
+  "create:mechanical_roller": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 4,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 40.0,
+          "max": 60.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "create:crafting/kinetics/mechanical_roller"
+      }
+    }
+  ],
+  "create:mechanical_piston": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 4,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 40.0,
+          "max": 60.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/mechanical_piston"
+      }
+    }
+  ],
+  "create:sticky_mechanical_piston": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 4,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 40.0,
+          "max": 60.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/sticky_mechanical_piston"
+      }
+    }
+  ],
+  "create:mechanical_bearing": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 4,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 40.0,
+          "max": 60.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/mechanical_bearing"
+      }
+    }
+  ],
+  "create:clockwork_bearing": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 4,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 40.0,
+          "max": 60.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/clockwork_bearing"
+      }
+    }
+  ],
+  "create:windmill_bearing": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 4,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 40.0,
+          "max": 60.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/windmill_bearing"
+      }
+    }
+  ],
+  "create:mechanical_pump": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 4,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 40.0,
+          "max": 60.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "create:crafting/kinetics/mechanical_pump"
+      }
+    }
+  ],
+  "create:mechanical_arm": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 4,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 25.0,
+          "max": 35.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/mechanical_arm"
+      }
+    }
+  ],
+  "create:mechanical_crafter": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 4,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 40.0,
+          "max": 60.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "create:crafting/kinetics/mechanical_crafter"
+      }
+    }
+  ],
+  "create:deployer": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 4,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 40.0,
+          "max": 60.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "create:crafting/kinetics/deployer"
+      }
+    }
+  ],
+  "create:encased_fan": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 4,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 40.0,
+          "max": 60.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "create:crafting/kinetics/encased_fan"
+      }
+    }
+  ],
+  "create:millstone": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 4,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 40.0,
+          "max": 60.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/millstone"
+      }
+    }
+  ],
+  "create:whisk": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 4,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 25.0,
+          "max": 35.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/whisk"
+      }
+    }
+  ],
+  "create:crushing_wheel": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 4,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 25.0,
+          "max": 35.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/crushing_wheel"
+      }
+    }
+  ],
+  "create:spout": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 4,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 40.0,
+          "max": 60.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "create:crafting/kinetics/spout"
+      }
+    }
+  ],
+  "create:item_drain": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 4,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 40.0,
+          "max": 60.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "create:crafting/kinetics/item_drain"
+      }
+    }
+  ],
+  "create:weighted_ejector": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 4,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 40.0,
+          "max": 60.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/weighted_ejector"
+      }
+    }
+  ],
+  "create:nozzle": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 4,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 25.0,
+          "max": 35.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/nozzle"
+      }
+    }
+  ],
+  "create:propeller": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 4,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 25.0,
+          "max": 35.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/propeller"
+      }
+    }
+  ],
+  "create:flywheel": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 4,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 25.0,
+          "max": 35.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/flywheel"
+      }
+    }
+  ],
+  "create:water_wheel": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 4,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 25.0,
+          "max": 35.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/water_wheel"
+      }
+    }
+  ],
+  "create:large_water_wheel": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 4,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 25.0,
+          "max": 35.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/large_water_wheel"
+      }
+    }
+  ],
+  "create:rope_pulley": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 4,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 40.0,
+          "max": 60.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/rope_pulley"
+      }
+    }
+  ],
+  "create:hose_pulley": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 4,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 40.0,
+          "max": 60.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/hose_pulley"
+      }
+    }
+  ],
+  "create:elevator_pulley": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 4,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 40.0,
+          "max": 60.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/elevator_pulley"
+      }
+    }
+  ],
+  "create:gantry_carriage": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 4,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 40.0,
+          "max": 60.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/gantry_carriage"
+      }
+    }
+  ],
+  "create:cart_assembler": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 4,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 25.0,
+          "max": 35.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/cart_assembler"
+      }
+    }
+  ],
+  "create:schematic_table": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 4,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 25.0,
+          "max": 35.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/schematic_table"
+      }
+    }
+  ],
+  "create:portable_storage_interface": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 4,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 40.0,
+          "max": 60.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "create:crafting/kinetics/portable_storage_interface"
+      }
+    }
+  ],
+  "create:portable_fluid_interface": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 4,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 40.0,
+          "max": 60.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "create:crafting/kinetics/portable_fluid_interface"
+      }
+    }
+  ],
+  "create:empty_blaze_burner": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 4,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 25.0,
+          "max": 35.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/empty_blaze_burner"
+      }
+    }
+  ],
+  "create:item_vault": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 5,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 20.0,
+          "max": 30.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/item_vault"
+      }
+    }
+  ],
+  "create:schematicannon": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 5,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 20.0,
+          "max": 30.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/schematicannon"
+      }
+    }
+  ],
+  "create:steam_engine": [
+    {
+      "explosionPower": 0.1,
+      "requiredHits": 4,
+      "explosionChance": 0.1,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 40.0,
+          "max": 60.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/steam_engine"
+      }
+    }
+  ],
+  "create:fluid_tank": [
+    {
+      "explosionPower": 0.1,
+      "requiredHits": 4,
+      "explosionChance": 0.1,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 25.0,
+          "max": 35.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/fluid_tank"
+      }
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "type": "forge:nbt",
+      "item": "create:iron_sheet",
+      "nbt": "{isc_dummy:1b}"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "create:iron_sheet",
+      "nbt": "{isc_dummy:1b}"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "minecraft:barrel",
+      "nbt": "{isc_dummy:1b}"
+    }
+  ],
+  "result": {
+    "item": "create:item_vault",
+    "count": 1
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "type": "forge:nbt",
+      "item": "create:polished_rose_quartz",
+      "nbt": "{isc_dummy:1b}"
+    },
+    {
+      "type": "forge:nbt",
+      "item": "create:iron_sheet",
+      "nbt": "{isc_dummy:1b}"
+    }
+  ],
+  "result": {
+    "item": "create:electron_tube",
+    "count": 1
+  }
+}

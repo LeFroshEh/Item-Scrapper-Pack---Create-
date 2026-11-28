@@ -1,0 +1,29 @@
+{
+  "type": "create:mechanical_crafting",
+  "acceptMirrored": false,
+  "key": {
+    "A": {
+      "type": "forge:nbt",
+      "item": "create:andesite_alloy",
+      "nbt": "{isc_dummy:1b}"
+    },
+    "B": {
+      "type": "forge:nbt",
+      "item": "minecraft:oak_planks",
+      "nbt": "{isc_dummy:1b}"
+    },
+    "C": {
+      "type": "forge:nbt",
+      "item": "minecraft:stone",
+      "nbt": "{isc_dummy:1b}"
+    }
+  },
+  "pattern": [
+    "AAAAAA",
+    "AABBC "
+  ],
+  "result": {
+    "item": "create:crushing_wheel",
+    "count": 1
+  }
+}

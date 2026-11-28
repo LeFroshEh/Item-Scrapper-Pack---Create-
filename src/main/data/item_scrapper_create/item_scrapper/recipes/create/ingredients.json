@@ -1,0 +1,240 @@
+{
+  "create:shaft": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 3,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 60.0,
+          "max": 75.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "create:crafting/kinetics/shaft"
+      }
+    }
+  ],
+  "create:cogwheel": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 3,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 60.0,
+          "max": 75.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/cogwheel"
+      }
+    }
+  ],
+  "create:large_cogwheel": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 3,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 60.0,
+          "max": 75.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/large_cogwheel"
+      }
+    }
+  ],
+  "create:electron_tube": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 3,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 60.0,
+          "max": 75.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/electron_tube"
+      }
+    }
+  ],
+  "create:transmitter": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 3,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 60.0,
+          "max": 75.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/transmitter"
+      }
+    }
+  ],
+  "create:fluid_pipe": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 3,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 60.0,
+          "max": 75.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/fluid_pipe"
+      }
+    }
+  ],
+  "create:belt_connector": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 3,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 60.0,
+          "max": 75.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "create:crafting/kinetics/belt_connector"
+      }
+    }
+  ],
+  "create:metal_bracket": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 3,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 60.0,
+          "max": 75.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/metal_bracket"
+      }
+    }
+  ],
+  "create:metal_girder": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 3,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 60.0,
+          "max": 75.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/metal_girder"
+      }
+    }
+  ],
+  "create:wooden_bracket": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 3,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 60.0,
+          "max": 75.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/wooden_bracket"
+      }
+    }
+  ],
+  "create:piston_extension_pole": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 3,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 60.0,
+          "max": 75.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/piston_extension_pole"
+      }
+    }
+  ],
+  "create:hand_crank": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 3,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 60.0,
+          "max": 75.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/hand_crank"
+      }
+    }
+  ],
+  "create:copper_valve_handle": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 3,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 60.0,
+          "max": 75.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/copper_valve_handle"
+      }
+    }
+  ],
+  "create:crafter_slot_cover": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 3,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 60.0,
+          "max": 75.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/crafter_slot_cover"
+      }
+    }
+  ]
+}

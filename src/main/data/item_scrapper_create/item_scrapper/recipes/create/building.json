@@ -1,0 +1,631 @@
+{
+  "create:oak_window": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 2,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 25.0,
+          "max": 35.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/oak_window"
+      }
+    }
+  ],
+  "create:spruce_window": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 2,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 25.0,
+          "max": 35.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/spruce_window"
+      }
+    }
+  ],
+  "create:birch_window": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 2,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 25.0,
+          "max": 35.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/birch_window"
+      }
+    }
+  ],
+  "create:jungle_window": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 2,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 25.0,
+          "max": 35.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/jungle_window"
+      }
+    }
+  ],
+  "create:acacia_window": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 2,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 25.0,
+          "max": 35.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/acacia_window"
+      }
+    }
+  ],
+  "create:dark_oak_window": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 2,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 25.0,
+          "max": 35.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/dark_oak_window"
+      }
+    }
+  ],
+  "create:mangrove_window": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 2,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 25.0,
+          "max": 35.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/mangrove_window"
+      }
+    }
+  ],
+  "create:cherry_window": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 2,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 25.0,
+          "max": 35.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/cherry_window"
+      }
+    }
+  ],
+  "create:bamboo_window": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 2,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 25.0,
+          "max": 35.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/bamboo_window"
+      }
+    }
+  ],
+  "create:crimson_window": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 2,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 25.0,
+          "max": 35.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/crimson_window"
+      }
+    }
+  ],
+  "create:warped_window": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 2,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 25.0,
+          "max": 35.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/warped_window"
+      }
+    }
+  ],
+  "create:industrial_iron_window": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 2,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 25.0,
+          "max": 35.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/industrial_iron_window"
+      }
+    }
+  ],
+  "create:ornate_iron_window": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 2,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 25.0,
+          "max": 35.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/ornate_iron_window"
+      }
+    }
+  ],
+  "create:weathered_iron_window": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 2,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 25.0,
+          "max": 35.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/weathered_iron_window"
+      }
+    }
+  ],
+  "create:andesite_door": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 2,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 40.0,
+          "max": 60.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/andesite_door"
+      }
+    }
+  ],
+  "create:brass_door": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 2,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 40.0,
+          "max": 60.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/brass_door"
+      }
+    }
+  ],
+  "create:copper_door": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 2,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 40.0,
+          "max": 60.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/copper_door"
+      }
+    }
+  ],
+  "create:framed_glass_door": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 2,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 40.0,
+          "max": 60.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/framed_glass_door"
+      }
+    }
+  ],
+  "create:framed_glass_trapdoor": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 2,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 40.0,
+          "max": 60.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/framed_glass_trapdoor"
+      }
+    }
+  ],
+  "create:train_door": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 2,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 40.0,
+          "max": 60.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/train_door"
+      }
+    }
+  ],
+  "create:train_trapdoor": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 2,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 40.0,
+          "max": 60.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/train_trapdoor"
+      }
+    }
+  ],
+  "create:copper_shingle_slab": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 2,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 25.0,
+          "max": 35.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "create:copper_shingle_slab"
+      }
+    }
+  ],
+  "create:copper_shingle_stairs": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 2,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 25.0,
+          "max": 35.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "create:copper_shingle_stairs"
+      }
+    }
+  ],
+  "create:copper_tile_slab": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 2,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 25.0,
+          "max": 35.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "create:copper_tile_slab"
+      }
+    }
+  ],
+  "create:copper_tile_stairs": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 2,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 25.0,
+          "max": 35.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "create:copper_tile_stairs"
+      }
+    }
+  ],
+  "create:exposed_copper_shingle_slab": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 2,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 25.0,
+          "max": 35.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "create:exposed_copper_shingle_slab"
+      }
+    }
+  ],
+  "create:exposed_copper_shingle_stairs": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 2,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 25.0,
+          "max": 35.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "create:exposed_copper_shingle_stairs"
+      }
+    }
+  ],
+  "create:exposed_copper_tile_slab": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 2,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 25.0,
+          "max": 35.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "create:exposed_copper_tile_slab"
+      }
+    }
+  ],
+  "create:exposed_copper_tile_stairs": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 2,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 25.0,
+          "max": 35.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "create:exposed_copper_tile_stairs"
+      }
+    }
+  ],
+  "create:weathered_copper_shingle_slab": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 2,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 25.0,
+          "max": 35.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "create:weathered_copper_shingle_slab"
+      }
+    }
+  ],
+  "create:weathered_copper_shingle_stairs": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 2,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 25.0,
+          "max": 35.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "create:weathered_copper_shingle_stairs"
+      }
+    }
+  ],
+  "create:weathered_copper_tile_slab": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 2,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 25.0,
+          "max": 35.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "create:weathered_copper_tile_slab"
+      }
+    }
+  ],
+  "create:weathered_copper_tile_stairs": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 2,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 25.0,
+          "max": 35.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "create:weathered_copper_tile_stairs"
+      }
+    }
+  ],
+  "create:oxidized_copper_shingle_slab": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 2,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 25.0,
+          "max": 35.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "create:oxidized_copper_shingle_slab"
+      }
+    }
+  ],
+  "create:oxidized_copper_shingle_stairs": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 2,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 25.0,
+          "max": 35.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "create:oxidized_copper_shingle_stairs"
+      }
+    }
+  ],
+  "create:oxidized_copper_tile_slab": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 2,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 25.0,
+          "max": 35.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "create:oxidized_copper_tile_slab"
+      }
+    }
+  ],
+  "create:oxidized_copper_tile_stairs": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 2,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 25.0,
+          "max": 35.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "create:oxidized_copper_tile_stairs"
+      }
+    }
+  ]
+}

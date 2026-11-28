@@ -1,0 +1,70 @@
+{
+  "create:copper_diving_helmet": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 3,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 25.0,
+          "max": 35.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/copper_diving_helmet"
+      }
+    }
+  ],
+  "create:copper_diving_boots": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 3,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 25.0,
+          "max": 35.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/copper_diving_boots"
+      }
+    }
+  ],
+  "create:netherite_diving_helmet": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 4,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 40.0,
+          "max": 60.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/netherite_diving_helmet"
+      }
+    }
+  ],
+  "create:netherite_diving_boots": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 4,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 40.0,
+          "max": 60.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/netherite_diving_boots"
+      }
+    }
+  ]
+}

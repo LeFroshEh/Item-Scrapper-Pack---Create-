@@ -1,0 +1,1090 @@
+{
+  "create:white_seat": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 2,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 40.0,
+          "max": 60.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/white_seat"
+      }
+    }
+  ],
+  "create:orange_seat": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 2,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 40.0,
+          "max": 60.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/orange_seat"
+      }
+    }
+  ],
+  "create:magenta_seat": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 2,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 40.0,
+          "max": 60.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/magenta_seat"
+      }
+    }
+  ],
+  "create:light_blue_seat": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 2,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 40.0,
+          "max": 60.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/light_blue_seat"
+      }
+    }
+  ],
+  "create:yellow_seat": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 2,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 40.0,
+          "max": 60.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/yellow_seat"
+      }
+    }
+  ],
+  "create:lime_seat": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 2,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 40.0,
+          "max": 60.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/lime_seat"
+      }
+    }
+  ],
+  "create:pink_seat": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 2,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 40.0,
+          "max": 60.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/pink_seat"
+      }
+    }
+  ],
+  "create:gray_seat": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 2,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 40.0,
+          "max": 60.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/gray_seat"
+      }
+    }
+  ],
+  "create:light_gray_seat": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 2,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 40.0,
+          "max": 60.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/light_gray_seat"
+      }
+    }
+  ],
+  "create:cyan_seat": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 2,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 40.0,
+          "max": 60.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/cyan_seat"
+      }
+    }
+  ],
+  "create:purple_seat": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 2,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 40.0,
+          "max": 60.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/purple_seat"
+      }
+    }
+  ],
+  "create:blue_seat": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 2,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 40.0,
+          "max": 60.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/blue_seat"
+      }
+    }
+  ],
+  "create:brown_seat": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 2,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 40.0,
+          "max": 60.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/brown_seat"
+      }
+    }
+  ],
+  "create:green_seat": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 2,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 40.0,
+          "max": 60.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/green_seat"
+      }
+    }
+  ],
+  "create:red_seat": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 2,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 40.0,
+          "max": 60.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/red_seat"
+      }
+    }
+  ],
+  "create:black_seat": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 2,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 40.0,
+          "max": 60.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/black_seat"
+      }
+    }
+  ],
+  "create:white_postbox": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 2,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 40.0,
+          "max": 60.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/white_postbox"
+      }
+    }
+  ],
+  "create:orange_postbox": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 2,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 40.0,
+          "max": 60.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/orange_postbox"
+      }
+    }
+  ],
+  "create:magenta_postbox": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 2,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 40.0,
+          "max": 60.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/magenta_postbox"
+      }
+    }
+  ],
+  "create:light_blue_postbox": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 2,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 40.0,
+          "max": 60.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/light_blue_postbox"
+      }
+    }
+  ],
+  "create:yellow_postbox": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 2,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 40.0,
+          "max": 60.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/yellow_postbox"
+      }
+    }
+  ],
+  "create:lime_postbox": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 2,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 40.0,
+          "max": 60.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/lime_postbox"
+      }
+    }
+  ],
+  "create:pink_postbox": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 2,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 40.0,
+          "max": 60.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/pink_postbox"
+      }
+    }
+  ],
+  "create:gray_postbox": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 2,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 40.0,
+          "max": 60.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/gray_postbox"
+      }
+    }
+  ],
+  "create:light_gray_postbox": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 2,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 40.0,
+          "max": 60.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/light_gray_postbox"
+      }
+    }
+  ],
+  "create:cyan_postbox": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 2,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 40.0,
+          "max": 60.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/cyan_postbox"
+      }
+    }
+  ],
+  "create:purple_postbox": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 2,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 40.0,
+          "max": 60.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/purple_postbox"
+      }
+    }
+  ],
+  "create:blue_postbox": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 2,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 40.0,
+          "max": 60.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/blue_postbox"
+      }
+    }
+  ],
+  "create:brown_postbox": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 2,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 40.0,
+          "max": 60.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/brown_postbox"
+      }
+    }
+  ],
+  "create:green_postbox": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 2,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 40.0,
+          "max": 60.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/green_postbox"
+      }
+    }
+  ],
+  "create:red_postbox": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 2,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 40.0,
+          "max": 60.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/red_postbox"
+      }
+    }
+  ],
+  "create:black_postbox": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 2,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 40.0,
+          "max": 60.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/black_postbox"
+      }
+    }
+  ],
+  "create:white_table_cloth": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 1,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 40.0,
+          "max": 60.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "create:crafting/logistics/white_table_cloth"
+      }
+    }
+  ],
+  "create:orange_table_cloth": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 1,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 40.0,
+          "max": 60.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "create:crafting/logistics/orange_table_cloth"
+      }
+    }
+  ],
+  "create:magenta_table_cloth": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 1,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 40.0,
+          "max": 60.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "create:crafting/logistics/magenta_table_cloth"
+      }
+    }
+  ],
+  "create:light_blue_table_cloth": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 1,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 40.0,
+          "max": 60.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "create:crafting/logistics/light_blue_table_cloth"
+      }
+    }
+  ],
+  "create:yellow_table_cloth": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 1,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 40.0,
+          "max": 60.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "create:crafting/logistics/yellow_table_cloth"
+      }
+    }
+  ],
+  "create:lime_table_cloth": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 1,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 40.0,
+          "max": 60.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "create:crafting/logistics/lime_table_cloth"
+      }
+    }
+  ],
+  "create:pink_table_cloth": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 1,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 40.0,
+          "max": 60.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "create:crafting/logistics/pink_table_cloth"
+      }
+    }
+  ],
+  "create:gray_table_cloth": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 1,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 40.0,
+          "max": 60.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "create:crafting/logistics/gray_table_cloth"
+      }
+    }
+  ],
+  "create:light_gray_table_cloth": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 1,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 40.0,
+          "max": 60.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "create:crafting/logistics/light_gray_table_cloth"
+      }
+    }
+  ],
+  "create:cyan_table_cloth": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 1,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 40.0,
+          "max": 60.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "create:crafting/logistics/cyan_table_cloth"
+      }
+    }
+  ],
+  "create:purple_table_cloth": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 1,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 40.0,
+          "max": 60.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "create:crafting/logistics/purple_table_cloth"
+      }
+    }
+  ],
+  "create:blue_table_cloth": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 1,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 40.0,
+          "max": 60.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "create:crafting/logistics/blue_table_cloth"
+      }
+    }
+  ],
+  "create:brown_table_cloth": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 1,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 40.0,
+          "max": 60.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "create:crafting/logistics/brown_table_cloth"
+      }
+    }
+  ],
+  "create:green_table_cloth": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 1,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 40.0,
+          "max": 60.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "create:crafting/logistics/green_table_cloth"
+      }
+    }
+  ],
+  "create:red_table_cloth": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 1,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 40.0,
+          "max": 60.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "create:crafting/logistics/red_table_cloth"
+      }
+    }
+  ],
+  "create:black_table_cloth": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 1,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 40.0,
+          "max": 60.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "create:crafting/logistics/black_table_cloth"
+      }
+    }
+  ],
+  "create:white_sail": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 2,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 40.0,
+          "max": 60.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/white_sail"
+      }
+    }
+  ],
+  "create:orange_sail": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 2,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 40.0,
+          "max": 60.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/orange_sail"
+      }
+    }
+  ],
+  "create:magenta_sail": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 2,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 40.0,
+          "max": 60.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/magenta_sail"
+      }
+    }
+  ],
+  "create:light_blue_sail": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 2,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 40.0,
+          "max": 60.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/light_blue_sail"
+      }
+    }
+  ],
+  "create:yellow_sail": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 2,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 40.0,
+          "max": 60.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/yellow_sail"
+      }
+    }
+  ],
+  "create:lime_sail": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 2,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 40.0,
+          "max": 60.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/lime_sail"
+      }
+    }
+  ],
+  "create:pink_sail": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 2,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 40.0,
+          "max": 60.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/pink_sail"
+      }
+    }
+  ],
+  "create:gray_sail": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 2,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 40.0,
+          "max": 60.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/gray_sail"
+      }
+    }
+  ],
+  "create:light_gray_sail": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 2,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 40.0,
+          "max": 60.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/light_gray_sail"
+      }
+    }
+  ],
+  "create:cyan_sail": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 2,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 40.0,
+          "max": 60.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/cyan_sail"
+      }
+    }
+  ],
+  "create:purple_sail": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 2,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 40.0,
+          "max": 60.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/purple_sail"
+      }
+    }
+  ],
+  "create:blue_sail": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 2,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 40.0,
+          "max": 60.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/blue_sail"
+      }
+    }
+  ],
+  "create:brown_sail": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 2,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 40.0,
+          "max": 60.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/brown_sail"
+      }
+    }
+  ],
+  "create:green_sail": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 2,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 40.0,
+          "max": 60.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/green_sail"
+      }
+    }
+  ],
+  "create:red_sail": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 2,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 40.0,
+          "max": 60.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/red_sail"
+      }
+    }
+  ],
+  "create:black_sail": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 2,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 40.0,
+          "max": 60.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/black_sail"
+      }
+    }
+  ]
+}

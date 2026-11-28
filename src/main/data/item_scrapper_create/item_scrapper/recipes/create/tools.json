@@ -1,0 +1,223 @@
+{
+  "create:wrench": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 2,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 25.0,
+          "max": 35.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/wrench"
+      }
+    }
+  ],
+  "create:goggles": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 2,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 25.0,
+          "max": 35.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/goggles"
+      }
+    }
+  ],
+  "create:brass_hand": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 2,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 25.0,
+          "max": 35.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/brass_hand"
+      }
+    }
+  ],
+  "create:minecart_coupling": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 2,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 25.0,
+          "max": 35.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/minecart_coupling"
+      }
+    }
+  ],
+  "create:peculiar_bell": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 2,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 40.0,
+          "max": 60.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/peculiar_bell"
+      }
+    }
+  ],
+  "create:steam_whistle": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 2,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 40.0,
+          "max": 60.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/steam_whistle"
+      }
+    }
+  ],
+  "create:brown_toolbox": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 2,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 25.0,
+          "max": 35.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/brown_toolbox"
+      }
+    }
+  ],
+  "create:cuckoo_clock": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 2,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 40.0,
+          "max": 60.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/cuckoo_clock"
+      }
+    }
+  ],
+  "create:linked_controller": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 3,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 25.0,
+          "max": 35.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/linked_controller"
+      }
+    }
+  ],
+  "create:potato_cannon": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 3,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 25.0,
+          "max": 35.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/potato_cannon"
+      }
+    }
+  ],
+  "create:extendo_grip": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 3,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 25.0,
+          "max": 35.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/extendo_grip"
+      }
+    }
+  ],
+  "create:wand_of_symmetry": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 3,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 25.0,
+          "max": 35.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/wand_of_symmetry"
+      }
+    }
+  ],
+  "create:mysterious_cuckoo_clock": [
+    {
+      "explosionPower": 0.0,
+      "requiredHits": 3,
+      "explosionChance": 0.0,
+      "useDurabilityMultiplier": true,
+      "lootable": {
+        "amountForMaxReturn": 1,
+        "returnAmount": {
+          "min": 25.0,
+          "max": 35.0
+        },
+        "autoGenerateFromRecipe": true,
+        "recipeId": "item_scrapper_create:scrap/mysterious_cuckoo_clock"
+      }
+    }
+  ]
+}
